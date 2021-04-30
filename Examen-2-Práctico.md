@@ -239,7 +239,7 @@ Finalmente se realiza la operacion de la suma de pares más las últimas 4 local
 	4
 	6
 ## Código
-Véase [Código del programa](https://github.com/a01329882/TE2031/blob/dfc6e1a64b4aee3f6ed861baeca2077752b3f5a1/Examen2Practico)
+Véase [Código del programa](https://github.com/a01329882/TE2031/blob/SegundoExamenParcial/Examen2Practico)
 ## Output (Terminal)
 	
 	Ingrese un numero entre 0 y 255. Numero [0]: 1
@@ -274,7 +274,7 @@ Véase [Código del programa](https://github.com/a01329882/TE2031/blob/dfc6e1a64
 	Ingrese un numero entre 0 y 255. Numero [3]: 13
 	103
 ## Output de Pantalla OLED
-[Link del Video]()
+[Link del Video](https://youtu.be/iGiKPkvjgHg)
 
 	Pares:
 	3
