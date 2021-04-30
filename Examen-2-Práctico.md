@@ -1,4 +1,9 @@
 # Uso y almacenamiento de Memoria EEPROM de 256KB (24LC256) por medio de I2C
+Ingenieritos Pop
+* Roberto López Orea A01329882
+* Iván Jesús Vázquez Rivera A01329911
+* Luis Alfredo Pérez Rentería A01329646
+* Ian Calhy Vázquez Domínguez A01423732
 ## Introducción
 En este proyecto parcial se continuó trabajando sobre una Raspberry PI 3. En este proyecto se implemento un programa escrito en Python3 que permite escribir 20 datos distintos en las 20 primeras localidades de memoria de una EEPROM 24LC256. Los datos ingresados por el usuario a través de la terminal, serán almacenados para realizar las siguientes operaciones según su contenido:
 
