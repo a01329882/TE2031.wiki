@@ -204,7 +204,7 @@ Enseguida, según lo solicitado, se leen 4 nuevos datos para ser introducidos po
 	pares.clear()
 	bus.write_i2c_block_data(address,regmsbyte,[reglsbyte])
 
-Finalmente se realiza la operacion de la suma de pares más las últimas 4 localidades recién insertadas. El resultado obtenido es impreso tanto en terminal como en la pantalla OLED.
+Finalmente se realiza la operacion de la suma de pares más las últimas 4 localidades recién insertadas. El resultado obtenido es impreso tanto en terminal como en la pantalla OLED. En la pantalla OLED se finaliza el programa imprimiendo el mensaje "Finalizado".
 
 	for i in range (24):
 	    temp = int(bus.read_byte(address))
@@ -274,8 +274,58 @@ Véase [Código del programa](https://github.com/a01329882/TE2031/blob/dfc6e1a64
 	Ingrese un numero entre 0 y 255. Numero [3]: 13
 	103
 ## Output de Pantalla OLED
-[Link del Video](https://youtu.be/zMk4K8Fed-g)
+[Link del Video]()
+
+	Pares:
+	3
+	2
+	4
+	8
+	3
+	14
+	4
+	3
+	10
+	6
+	Impares:
+	1
+	5
+	2
+	6
+	9
+	12
+	1
+	6
+	8
+	4
+	Primos:
+	1
+	3
+	5
+	2
+	6
+	12
+	1
+	8
+	4
+	Multiplos de 3:
+	5
+	4
+	9
+	14
+	6
+	10
+	Suma de pares
+	57
+	Resta de impares
+	-54
+	Multiplicacion de primos
+	69120
+	Suma cuadrados multiplos 3
+	454
+	103
+	Finalizado
 ## Referencias
-[Recursos de Clase](https://sites.google.com/tec.mx/te2031etr/p%C3%A1gina-principal?authuser=0)
+[Recursos de Clase](https://sites.google.com/tec.mx/te2031etr/p%C3%A1gina-principal/temas?authuser=0)
 
 [smbus2](https://pypi.org/project/smbus2/)
